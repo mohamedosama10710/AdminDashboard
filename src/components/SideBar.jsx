@@ -140,11 +140,12 @@ const SideBar = ({ open, handleDrawerClose }) => {
         alt="Remy Sharp"
         
       />
+      
       <Typography
         align="center"
         sx={{ fontSize: open ? 17 : 0, transition: "0.25s" }}
       >
-        mohamed saeed
+        mohamed osama
       </Typography>
       <Typography
         align="center"
